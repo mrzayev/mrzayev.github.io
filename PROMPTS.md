@@ -57,6 +57,10 @@ Prompts were written in Azerbaijani; an English translation is given in brackets
 *(Do it with mrzayev.)*
 → The AI created the public repository `mrzayev/mrzayev.github.io`, pushed the project (the user approved the GitHub sign-in once) and checked that GitHub Pages serves every page at https://mrzayev.github.io
 
+**12.** `burda bax ejpt certified ve ctf player qeribe durur onlari duzelt` + screenshot of the hero terminal
+*(Look here — "eJPT Certified" and "CTF Player" look strange, fix them.)*
+→ The floating badges were covering the terminal text. The AI moved all three badges (Web Security, CTF Player, eJPT Certified) into a neat row under the terminal, kept a softer floating animation, and showed them on mobile too.
+
 <!-- Add every next prompt here with its full text, e.g.:
 **5.** `...`
 → what changed

@@ -626,8 +626,10 @@ svg {
 .hero-visual {
 	position: relative;
 	display: flex;
+	flex-direction: column;
 	justify-content: center;
 	align-items: center;
+	gap: 22px;
 	min-height: 420px;
 }
 
@@ -718,9 +720,20 @@ svg {
 	color: #febc2e;
 }
 
-.floating-card {
-	position: absolute;
+/* Badges under the terminal (a row, so they never cover the terminal text) */
+.hero-chips {
+	position: relative;
 	z-index: 3;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 12px;
+	width: 100%;
+	max-width: 470px;
+}
+
+.floating-card {
+	position: relative;
 	display: flex;
 	align-items: center;
 	gap: 10px;
@@ -740,13 +753,17 @@ svg {
 	font-size: 18px;
 }
 
-.fc-1 { top: 0; left: -10px; }
-.fc-2 { bottom: 40px; right: -20px; animation-delay: -2s; }
-.fc-3 { bottom: -10px; left: 30px; animation-delay: -4s; }
+.fc-2 { animation-delay: -2s; }
+.fc-3 { animation-delay: -4s; }
+
+.floating-card:hover {
+	border-color: rgba(0, 255, 157, 0.4);
+	color: var(--primary);
+}
 
 @keyframes floatCard {
 	0%, 100% { transform: translateY(0); }
-	50% { transform: translateY(-14px); }
+	50% { transform: translateY(-6px); }
 }
 
 /* Metrics strip */
@@ -1942,7 +1959,8 @@ a.contact-item:hover {
 	}
 
 	.floating-card {
-		display: none;
+		padding: 9px 14px;
+		font-size: 12px;
 	}
 
 	.terminal {
