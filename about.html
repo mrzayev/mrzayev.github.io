@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Murad Rzayev</title>
+    <meta name="description" content="About Murad Rzayev: cybersecurity student, bug bounty hunter and web developer.">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+        <div class="loader-terminal"><span class="prompt">$</span>cat about.md<span class="cursor"></span></div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <canvas id="matrixCanvas" class="matrix-bg" aria-hidden="true"></canvas>
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    <div class="grid-overlay" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="nav-brand" aria-label="Murad Rzayev — home">
+                <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00ff9d"/><stop offset="1" stop-color="#00b3ff"/></linearGradient></defs><path d="M50 8 84 21v25c0 22-14.5 37-34 44-19.5-7-34-22-34-44V21z" fill="none" stroke="url(#logoGrad)" stroke-width="6" stroke-linejoin="round"/><path d="M36 40l11 10-11 10" fill="none" stroke="#00ff9d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M53 62h14" stroke="#00b3ff" stroke-width="6" stroke-linecap="round"/></svg>
+                <span>murad<span class="accent">.sec</span></span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="container page">
+        <section class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">whoami --verbose</span>
+                <h1 class="section-title glitch" data-text="About Me">About Me</h1>
+                <p class="section-subtitle">A student who likes to understand how things work — and how they break.</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <h2>Security-minded developer</h2>
+                    <p>Hi! I'm <strong>Murad Rzayev</strong>, a cybersecurity student who started with web development and quickly became curious about the other side: <strong>how attackers think</strong>.</p>
+                    <p>Today I combine both. I build full-stack web applications with HTML, CSS, JavaScript and Node.js, and I hunt for vulnerabilities in public <strong>bug bounty programs on Bugcrowd</strong>, always following each program's rules and disclosing responsibly.</p>
+                    <p>Knowing how to build software makes me a better tester, and knowing how software is attacked makes me a better developer. My goal is to grow into a <strong>web application security specialist</strong>.</p>
+                    <div class="hero-cta">
+                        <a href="projects.html" class="btn btn-primary">See my work</a>
+                        <a href="skills.html" class="btn btn-ghost">My skills</a>
+                    </div>
+                </div>
+                <div class="about-image glass-card reveal delay-2">
+                    <img src="images/avatar.svg" alt="Illustrated avatar of Murad: a hooded figure in front of a terminal" width="400" height="460">
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-label="Quick facts">
+            <div class="facts">
+                <div class="fact glass-card reveal">
+                    <div class="fact-icon" aria-hidden="true">🎓</div>
+                    <h3>Studying</h3>
+                    <p>Cybersecurity</p>
+                </div>
+                <div class="fact glass-card reveal delay-1">
+                    <div class="fact-icon" aria-hidden="true">🐞</div>
+                    <h3>Hunting on</h3>
+                    <p>Bugcrowd</p>
+                </div>
+                <div class="fact glass-card reveal delay-2">
+                    <div class="fact-icon" aria-hidden="true">🛠️</div>
+                    <h3>Favourite tool</h3>
+                    <p>Burp Suite</p>
+                </div>
+                <div class="fact glass-card reveal delay-3">
+                    <div class="fact-icon" aria-hidden="true">🗣️</div>
+                    <h3>Languages</h3>
+                    <p>Azerbaijani · English</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header reveal">
+                <span class="section-kicker">git log --oneline</span>
+                <h2 class="section-title">My Journey</h2>
+                <p class="section-subtitle">The path that brought me here, step by step.</p>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item glass-card reveal">
+                    <span class="timeline-step">commit 01</span>
+                    <h3>First lines of HTML</h3>
+                    <p>Started with simple static pages and discovered how much you can build with HTML, CSS and a bit of JavaScript.</p>
+                </article>
+                <article class="timeline-item glass-card reveal">
+                    <span class="timeline-step">commit 02</span>
+                    <h3>Full-stack projects</h3>
+                    <p>Built bigger projects with a Node.js back-end, like an online tutoring platform with student, teacher and admin dashboards.</p>
+                </article>
+                <article class="timeline-item glass-card reveal">
+                    <span class="timeline-step">commit 03</span>
+                    <h3>Into cybersecurity</h3>
+                    <p>Began studying cybersecurity, set up a home lab and practised the OWASP Top 10 on deliberately vulnerable apps.</p>
+                </article>
+                <article class="timeline-item glass-card reveal">
+                    <span class="timeline-step">commit 04 · HEAD</span>
+                    <h3>Bug bounty hunting</h3>
+                    <p>Now testing real applications in public bug bounty programs and writing clear, reproducible vulnerability reports.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© <span data-year>2026</span> Murad Rzayev · Built with AI, based on <a href="https://templatemo.com/tm-603-nexaverse" target="_blank" rel="noopener">Nexaverse by TemplateMo</a></p>
+            <ul class="social-links">
+                <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4v16h-4zM8 8h3.8v2.2h.05c.53-1 1.83-2.2 3.77-2.2 4.03 0 4.88 2.6 4.88 6V24h-4v-8.6c0-2-.04-4.6-2.8-4.6-2.8 0-3.2 2.2-3.2 4.4V24H8z"/></svg></a></li>
+                <li><a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></a></li>
+                <li><a href="https://bugcrowd.com/" target="_blank" rel="noopener" aria-label="Bugcrowd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="8" y="6" width="8" height="14" rx="4"/><path d="M12 6V4M9 3l1.5 2M15 3l-1.5 2M8 11H4M20 11h-4M8 16H5M19 16h-3"/></svg></a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/effects.js"></script>
+</body>
+</html>

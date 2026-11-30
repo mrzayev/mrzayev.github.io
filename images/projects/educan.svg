@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+  <title id="t">EduCan online tutoring platform dashboard illustration</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1426"/><stop offset="1" stop-color="#060912"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9d"/><stop offset="1" stop-color="#00b3ff"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="330" cy="40" r="120" fill="#00b3ff" opacity="0.08"/>
+  <!-- browser window -->
+  <rect x="40" y="40" width="320" height="220" rx="12" fill="#0d1424" stroke="#00b3ff" stroke-opacity="0.5"/>
+  <rect x="40" y="40" width="320" height="26" rx="12" fill="#121c30"/>
+  <circle cx="56" cy="53" r="4" fill="#ff5f57"/><circle cx="70" cy="53" r="4" fill="#febc2e"/><circle cx="84" cy="53" r="4" fill="#28c840"/>
+  <!-- sidebar -->
+  <rect x="52" y="78" width="70" height="170" rx="8" fill="#101a2e"/>
+  <rect x="62" y="92" width="50" height="8" rx="4" fill="url(#n)"/>
+  <rect x="62" y="112" width="40" height="6" rx="3" fill="#2a3a58"/>
+  <rect x="62" y="128" width="46" height="6" rx="3" fill="#2a3a58"/>
+  <rect x="62" y="144" width="36" height="6" rx="3" fill="#2a3a58"/>
+  <!-- video lesson -->
+  <rect x="134" y="78" width="140" height="92" rx="8" fill="#0a2236"/>
+  <polygon points="194,108 194,140 220,124" fill="#00ff9d"/>
+  <!-- calendar -->
+  <rect x="284" y="78" width="64" height="92" rx="8" fill="#101a2e"/>
+  <g fill="#2a3a58">
+    <rect x="292" y="92" width="10" height="10" rx="2"/><rect x="306" y="92" width="10" height="10" rx="2"/><rect x="320" y="92" width="10" height="10" rx="2"/><rect x="334" y="92" width="8" height="10" rx="2"/>
+    <rect x="292" y="108" width="10" height="10" rx="2"/><rect x="320" y="108" width="10" height="10" rx="2"/><rect x="334" y="108" width="8" height="10" rx="2"/>
+    <rect x="292" y="124" width="10" height="10" rx="2"/><rect x="306" y="124" width="10" height="10" rx="2"/><rect x="334" y="124" width="8" height="10" rx="2"/>
+  </g>
+  <rect x="306" y="108" width="10" height="10" rx="2" fill="#00ff9d"/>
+  <rect x="320" y="124" width="10" height="10" rx="2" fill="#00b3ff"/>
+  <!-- chart -->
+  <rect x="134" y="180" width="214" height="68" rx="8" fill="#101a2e"/>
+  <polyline points="146,234 176,214 206,222 236,198 266,206 296,190 336,196" fill="none" stroke="url(#n)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- grad cap -->
+  <g transform="translate(300 18)">
+    <polygon points="30,0 60,12 30,24 0,12" fill="#00ff9d"/>
+    <path d="M12 17v10c0 4 8 8 18 8s18-4 18-8V17" fill="none" stroke="#00ff9d" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t">
+  <title id="t">Home security lab illustration with servers, a shield and a network</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1a18"/><stop offset="1" stop-color="#05070d"/></linearGradient>
+    <linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00ff9d"/><stop offset="1" stop-color="#00b3ff"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- network lines -->
+  <g stroke="#00ff9d" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6">
+    <line x1="200" y1="150" x2="70" y2="70"/><line x1="200" y1="150" x2="330" y2="70"/>
+    <line x1="200" y1="150" x2="70" y2="230"/><line x1="200" y1="150" x2="330" y2="230"/>
+  </g>
+  <!-- servers -->
+  <g fill="#0d1a24" stroke="url(#n)" stroke-width="2">
+    <rect x="36" y="44" width="68" height="52" rx="8"/><rect x="296" y="44" width="68" height="52" rx="8"/>
+    <rect x="36" y="204" width="68" height="52" rx="8"/><rect x="296" y="204" width="68" height="52" rx="8"/>
+  </g>
+  <g fill="#00ff9d">
+    <rect x="46" y="56" width="36" height="5" rx="2"/><rect x="46" y="68" width="28" height="5" rx="2"/><circle cx="92" cy="82" r="4"/>
+    <rect x="306" y="56" width="36" height="5" rx="2"/><rect x="306" y="68" width="28" height="5" rx="2"/><circle cx="352" cy="82" r="4" fill="#ff4d6d"/>
+    <rect x="46" y="216" width="36" height="5" rx="2"/><rect x="46" y="228" width="28" height="5" rx="2"/><circle cx="92" cy="242" r="4"/>
+    <rect x="306" y="216" width="36" height="5" rx="2"/><rect x="306" y="228" width="28" height="5" rx="2"/><circle cx="352" cy="242" r="4"/>
+  </g>
+  <g font-family="JetBrains Mono, monospace" font-size="10" fill="#e6edf3" fill-opacity="0.55" text-anchor="middle">
+    <text x="70" y="112">kali</text><text x="330" y="112">dvwa</text>
+    <text x="70" y="272">juice-shop</text><text x="330" y="272">burp</text>
+  </g>
+  <!-- shield -->
+  <circle cx="200" cy="150" r="70" fill="#00ff9d" fill-opacity="0.06"/>
+  <path d="M200 92l46 18v34c0 30-20 50-46 60-26-10-46-30-46-60v-34z" fill="#0b1614" stroke="url(#n)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 150l14 14 26-28" fill="none" stroke="#00ff9d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
