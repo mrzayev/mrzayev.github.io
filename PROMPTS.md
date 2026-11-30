@@ -38,6 +38,10 @@ Prompts were written in Azerbaijani; an English translation is given in brackets
 *(Can we replace these percentages with something else? No percentages at all.)*
 → The AI removed the percentage progress bars and replaced them with skill cards: each skill has a short description of where it was used and a terminal-style status tag such as `[certified]`, `[hands-on]`, `[work exp]`, `[basic]`. Skill tabs were regrouped to follow the CV: security / infrastructure / development & tools.
 
+**7.** `https://www.linkedin.com/in/murad-rzayev-aa2295318/ https://github.com/muradrzayevf`
+*(My LinkedIn and GitHub profile links.)*
+→ The AI replaced the placeholder LinkedIn and GitHub links in the footer of every page and on the contact page.
+
 <!-- Add every next prompt here with its full text, e.g.:
 **5.** `...`
 → what changed
