@@ -42,6 +42,21 @@ Prompts were written in Azerbaijani; an English translation is given in brackets
 *(My LinkedIn and GitHub profile links.)*
 → The AI replaced the placeholder LinkedIn and GitHub links in the footer of every page and on the contact page.
 
+**8.** `Bəli, keçək`
+*(Yes, let's go — publish the site on GitHub Pages.)*
+→ The AI asked for the repository name. Answer: **`<username>.github.io`** (so the site opens on the main GitHub Pages address).
+
+**9.** `sene access versem sen ede bilersen?`
+*(If I give you access, can you do it?)*
+→ The AI opened GitHub in its built-in browser so the user could sign in themselves (no passwords or tokens were shared with the AI).
+
+**10.** `Daxil oldum` → *(I signed in.)*
+→ The AI noticed the signed-in account was `mrzayev`, not `muradrzayevf`, and asked which account to use.
+
+**11.** `mrzayev ile et`
+*(Do it with mrzayev.)*
+→ The AI created the public repository `mrzayev/mrzayev.github.io`, pushed the project (the user approved the GitHub sign-in once) and checked that GitHub Pages serves every page at https://mrzayev.github.io
+
 <!-- Add every next prompt here with its full text, e.g.:
 **5.** `...`
 → what changed
