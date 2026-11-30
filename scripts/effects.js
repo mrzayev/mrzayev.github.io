@@ -64,10 +64,11 @@
 
    if (terminalBody) {
       const script = [
-         { cmd: 'whoami', out: '<span class="hl">murad_rzayev</span>' },
-         { cmd: 'cat focus.txt', out: 'web security · bug bounty · full-stack dev' },
-         { cmd: 'nmap --top-skills murad', out: 'PORT   STATE  SERVICE\n80/tcp open   html-css-js\n443/tcp open  web-security\n8080/tcp open node-python' },
-         { cmd: './status --now', out: '<span class="warn">[!]</span> learning every day · <span class="hl">open to internships</span>' }
+         { cmd: 'whoami', out: '<span class="hl">murad_rzayev</span> · Tallinn, Estonia' },
+         { cmd: 'cat certs.txt', out: 'eJPT — Junior Penetration Tester (INE, 2026)' },
+         { cmd: 'thm --rank', out: 'TryHackMe: <span class="hl">top 2%</span> worldwide' },
+         { cmd: 'nmap --top-skills murad', out: 'PORT    STATE  SERVICE\n80/tcp  open   web-app-security\n25/tcp  open   mail-server-admin\n443/tcp open   recon-enumeration' },
+         { cmd: './status --now', out: '<span class="warn">[!]</span> studying @ TalTech · <span class="hl">open to internships</span>' }
       ];
 
       const prompt = '<span class="ps1">murad@portfolio<b>:~$</b></span> ';

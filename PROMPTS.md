@@ -30,6 +30,14 @@ Prompts were written in Azerbaijani; an English translation is given in brackets
 **4.** Personal details: name **Murad Rzayev**, profile **cybersecurity + web development**, site language **English**
 → The AI rebuilt the template into the final multi-page site (see "Modifications" below).
 
+**5.** `cv budur burdakilardan gotur linki` + attached CV file (`Murad_Rzayev_CV.docx`)
+*(Here is my CV, take the link from it.)*
+→ The AI read the CV, added the TryHackMe profile link (footer, contact page, projects) in place of the placeholder Bugcrowd link, and updated the site content to match the CV: eJPT certification, TalTech, ADA University, Maven Growth and Consulting, top 2% on TryHackMe, web security research and the business-automation Telegram bot.
+
+**6.** `bir de burdaki faizleri basqa bir seyle evez etsek olar umumiyetle faiz olmasin` + screenshot of the Skills page
+*(Can we replace these percentages with something else? No percentages at all.)*
+→ The AI removed the percentage progress bars and replaced them with skill cards: each skill has a short description of where it was used and a terminal-style status tag such as `[certified]`, `[hands-on]`, `[work exp]`, `[basic]`. Skill tabs were regrouped to follow the CV: security / infrastructure / development & tools.
+
 <!-- Add every next prompt here with its full text, e.g.:
 **5.** `...`
 → what changed
@@ -46,8 +54,9 @@ Prompts were written in Azerbaijani; an English translation is given in brackets
 - New **fonts**: Syne + Outfit → Space Grotesk + JetBrains Mono
 - Replaced all stock photos and Unsplash testimonial photos with **new SVG illustrations** (avatar, 6 project images, favicon/logo)
 - New **logo**: hexagon → shield with terminal prompt
-- New **animations**: matrix "code rain" canvas background, typing terminal in the hero, terminal-style loading screen, scanline sweep, scroll-reveal, glitch effect on page titles, animated skill bars, animated counters
+- New **animations**: matrix "code rain" canvas background, typing terminal in the hero, terminal-style loading screen, scanline sweep, scroll-reveal, glitch effect on page titles, staggered skill cards, animated counters
 - New **components**: project filter + project details pop-up (modal), skill tabs with keyboard support, contact form with validation, FAQ accordion, back-to-top button
 - **Removed** excess content: Testimonials section (fake clients), Services section, `timer.html` (redirect to an external site), unused images
-- Added **social links** (LinkedIn, GitHub, Bugcrowd) in the footer and on the contact page
+- Added **social links** (LinkedIn, GitHub, TryHackMe) in the footer and on the contact page
+- Site content based on the CV (education, certification, experience, projects); skills shown as described cards instead of percentages
 - Accessibility & quality: skip link, `aria` attributes, focus styles, `prefers-reduced-motion` support, loading screen that also hides without JavaScript

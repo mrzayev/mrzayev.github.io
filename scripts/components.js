@@ -1,6 +1,6 @@
 /* ==========================================================
    components.js — interactive page components
-   (project filter + modal, skill tabs + bars, contact form validation)
+   (project filter + modal, skill tabs, contact form validation)
    ========================================================== */
 
 (() => {
@@ -63,16 +63,6 @@
       });
    }
 
-   /* ---------- Skill bars ---------- */
-   const fillBars = (scope) => {
-      scope.querySelectorAll('.skill-bar span[data-level]').forEach((bar) => {
-         bar.style.width = '0';
-         requestAnimationFrame(() => {
-            requestAnimationFrame(() => { bar.style.width = `${bar.dataset.level}%`; });
-         });
-      });
-   };
-
    /* ---------- Skill tabs (skills.html) ---------- */
    const tabButtons = document.querySelectorAll('.tab-btn');
 
@@ -92,8 +82,6 @@
             pane.classList.toggle('active', pane === target);
             pane.hidden = pane !== target;
          });
-
-         fillBars(target);
       });
 
       // Arrow-key navigation between tabs
@@ -106,22 +94,6 @@
          next.click();
       });
    });
-
-   // Animate the bars of the first visible tab when it scrolls into view
-   const firstPane = document.querySelector('.tab-pane.active');
-   if (firstPane) {
-      if ('IntersectionObserver' in window) {
-         const barObserver = new IntersectionObserver((entries, obs) => {
-            if (entries[0].isIntersecting) {
-               fillBars(firstPane);
-               obs.disconnect();
-            }
-         }, { threshold: 0.3 });
-         barObserver.observe(firstPane);
-      } else {
-         fillBars(firstPane);
-      }
-   }
 
    /* ---------- Contact form validation (contact.html) ---------- */
    const form = document.getElementById('contactForm');
